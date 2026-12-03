@@ -1,0 +1,422 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+    font-family: Inter, system-ui, sans-serif;
+}
+
+
+/* ================================
+   GLASS
+================================ */
+
+.glass {
+    background: rgba(2, 6, 23, 0.75);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+}
+
+
+/* ================================
+   GRID BACKGROUND
+================================ */
+
+.grid-bg {
+    background-image:
+        linear-gradient(
+            rgba(255,255,255,0.025) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(255,255,255,0.025) 1px,
+            transparent 1px
+        );
+
+    background-size: 40px 40px;
+}
+
+
+/* ================================
+   GRADIENT TEXT
+================================ */
+
+.gradient-text {
+    background: linear-gradient(
+        90deg,
+        #38bdf8,
+        #818cf8,
+        #c084fc
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+/* ================================
+   NAV
+================================ */
+
+.nav-link {
+    color: #94a3b8;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #60a5fa;
+}
+
+
+/* ================================
+   SECTION
+================================ */
+
+.section-label {
+    color: #60a5fa;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    margin-bottom: 12px;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.section-text {
+    color: #94a3b8;
+    line-height: 1.8;
+    max-width: 750px;
+    margin-bottom: 18px;
+}
+
+
+/* ================================
+   PROFILE
+================================ */
+
+.profile-card {
+    position: relative;
+    width: 380px;
+    min-height: 380px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 40px;
+
+    border: 1px solid rgba(96,165,250,0.2);
+
+    border-radius: 32px;
+
+    background:
+        rgba(15,23,42,0.65);
+
+    backdrop-filter: blur(20px);
+
+    overflow: hidden;
+
+    box-shadow:
+        0 30px 80px rgba(0,0,0,0.35);
+}
+
+.profile-glow {
+    position: absolute;
+
+    width: 220px;
+    height: 220px;
+
+    background: #2563eb;
+
+    filter: blur(100px);
+
+    opacity: 0.25;
+}
+
+
+/* ================================
+   SOCIAL
+================================ */
+
+.social-link {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    border: 1px solid #1e293b;
+
+    color: #94a3b8;
+
+    transition: 0.3s;
+}
+
+.social-link:hover {
+    color: #60a5fa;
+    border-color: #3b82f6;
+    transform: translateY(-3px);
+}
+
+
+/* ================================
+   SKILLS
+================================ */
+
+.skill-card {
+    padding: 30px 20px;
+
+    text-align: center;
+
+    border: 1px solid #1e293b;
+
+    border-radius: 20px;
+
+    background: rgba(15,23,42,0.45);
+
+    transition: 0.3s;
+}
+
+.skill-card span {
+    font-size: 2rem;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.skill-card h3 {
+    font-weight: 600;
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+    border-color: #3b82f6;
+}
+
+
+/* ================================
+   PROJECT
+================================ */
+
+.project-card {
+    overflow: hidden;
+
+    border-radius: 24px;
+
+    border: 1px solid #1e293b;
+
+    background:
+        rgba(15,23,42,0.55);
+
+    transition: 0.35s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+
+    border-color:
+        rgba(59,130,246,0.5);
+
+    box-shadow:
+        0 25px 70px rgba(0,0,0,0.35);
+}
+
+.project-image {
+    height: 220px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 5rem;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(59,130,246,0.18),
+            transparent 65%
+        );
+
+    border-bottom: 1px solid #1e293b;
+}
+
+.project-number {
+    color: #60a5fa;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.project-title {
+    font-size: 1.7rem;
+    font-weight: 700;
+    margin: 8px 0;
+}
+
+.project-description {
+    color: #94a3b8;
+    line-height: 1.7;
+}
+
+.tech-tag {
+    padding: 5px 10px;
+
+    font-size: 0.75rem;
+
+    border-radius: 999px;
+
+    background: #172033;
+
+    color: #94a3b8;
+}
+
+.project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    color: #60a5fa;
+
+    font-size: 0.9rem;
+
+    transition: 0.3s;
+}
+
+.project-link:hover {
+    color: #93c5fd;
+}
+
+
+/* ================================
+   FORM
+================================ */
+
+.form-input {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 15px 18px;
+
+    border-radius: 14px;
+
+    border: 1px solid #1e293b;
+
+    background: rgba(15,23,42,0.7);
+
+    color: white;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+.form-input:focus {
+    border-color: #3b82f6;
+}
+
+
+/* ================================
+   MODAL
+================================ */
+
+.modal-hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.modal-visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+#projectModal {
+    transition: 0.3s;
+}
+
+.modal-box {
+    position: relative;
+
+    width: 100%;
+    max-width: 600px;
+
+    padding: 35px;
+
+    border-radius: 24px;
+
+    border: 1px solid #334155;
+
+    background: #0f172a;
+
+    box-shadow:
+        0 30px 100px rgba(0,0,0,0.5);
+
+    transform: scale(0.96);
+    transition: transform 0.3s ease;
+}
+
+.modal-visible .modal-box {
+    transform: scale(1);
+}
+
+
+/* ================================
+   SCROLL REVEAL
+================================ */
+
+.reveal {
+    opacity: 0;
+
+    transform: translateY(30px);
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 768px) {
+
+    .profile-card {
+        width: 100%;
+        max-width: 360px;
+        min-height: 320px;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .reveal,
+    .modal-box,
+    #projectModal {
+        transition: none;
+    }
+}

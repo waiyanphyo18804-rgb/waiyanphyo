@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Wai Yan Phyo | Software Engineer</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-slate-950 text-slate-200">
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="fixed top-0 left-0 right-0 z-50 glass">
+
+        <div class="max-w-7xl mx-auto px-6 py-4
+                    flex items-center justify-between">
+
+            <a href="#home"
+               class="text-xl font-bold gradient-text">
+                WYP.
+            </a>
+
+            <!-- Desktop Navigation -->
+
+            <div class="hidden md:flex items-center gap-8">
+
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+
+            </div>
+
+            <!-- Mobile Button -->
+
+            <button id="menuButton"
+                    class="md:hidden">
+
+                <i data-lucide="menu"></i>
+
+            </button>
+
+        </div>
+
+        <!-- Mobile Menu -->
+
+        <div id="mobileMenu"
+             class="hidden md:hidden px-6 pb-5">
+
+            <div class="flex flex-col gap-4">
+
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ================= HERO ================= -->
+
+    <section id="home"
+             class="min-h-screen flex items-center
+                    grid-bg pt-24">
+
+        <div class="max-w-7xl mx-auto px-6 w-full">
+
+            <div class="grid md:grid-cols-2 gap-12
+                        items-center">
+
+                <!-- Hero Text -->
+
+                <div class="reveal">
+
+                    <p class="text-blue-400 mb-4">
+                        Hello, I'm
+                    </p>
+
+                    <h1 class="hero-title text-5xl md:text-7xl
+                               font-bold mb-6">
+
+                        Wai Yan
+                        <span class="gradient-text">
+                            Phyo
+                        </span>
+
+                    </h1>
+
+                    <h2 class="text-2xl md:text-3xl
+                               font-semibold text-slate-300 mb-6">
+
+                        Software Engineer
+                        <span class="text-blue-400">•</span>
+                        AI Builder
+                        <span class="text-blue-400">•</span>
+                        Full-Stack Developer
+
+                    </h2>
+
+                    <p class="text-slate-400 max-w-xl
+                              text-lg leading-relaxed mb-8">
+
+                        I build practical software products,
+                        AI-powered systems and modern web
+                        applications that solve real-world problems.
+
+                    </p>
+
+
+                    <!-- Buttons -->
+
+                    <div class="flex flex-wrap gap-4">
+
+                        <a href="#projects"
+                           class="primary-btn
+                                  px-6 py-3 rounded-xl
+                                  bg-blue-600
+                                  hover:bg-blue-500
+                                  font-semibold">
+
+                            View My Projects
+
+                        </a>
+
+                        <a href="#contact"
+                           class="px-6 py-3 rounded-xl
+                                  border border-slate-700
+                                  hover:border-blue-500
+                                  transition">
+
+                            Contact Me
+
+                        </a>
+
+                    </div>
+
+
+                    <!-- Social -->
+
+                   <!-- Social Links -->
+<div class="flex gap-5 mt-8">
+
+    <a href="#" class="social-link">
+        <i data-lucide="github"></i>
+    </a>
+
+    <a href="#" class="social-link">
+        <i data-lucide="linkedin"></i>
+    </a>
+
+    <a href="https://t.me/waiyan_ml"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="social-link"
+       title="Telegram">
+        <i data-lucide="send"></i>
+    </a>
+
+</div>
+
+                </div>
+
+
+                <!-- Hero Visual -->
+
+               <!-- Hero Visual -->
+<div class="reveal flex justify-center">
+
+    <div class="profile-card">
+
+        <div class="profile-glow"></div>
+
+        <div class="relative z-10 text-center">
+
+            <!-- Emoji အစား ကိုယ်ပိုင် Profile ပုံ ထည့်ထားသော နေရာ -->
+            <div class="w-40 h-40
+                        mx-auto mb-6
+                        rounded-full
+                        overflow-hidden
+                        border-2 border-blue-400/50
+                        shadow-lg shadow-blue-500/20">
+
+                <img src="images/profile.jpg"
+                     alt="Wai Yan Phyo"
+                     class="w-full h-full object-cover object-top">
+
+            </div>
+
+            <h3 class="text-2xl font-bold">
+                Software Engineer
+            </h3>
+
+            <p class="text-slate-400 mt-2">
+                Building the future with code + AI
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ABOUT ================= -->
+
+    <section id="about"
+             class="py-24">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="reveal">
+
+                <p class="section-label">
+                    ABOUT ME
+                </p>
+
+                <h2 class="section-title">
+                    Building skills that matter.
+                </h2>
+
+                <p class="section-text">
+
+                    I'm a Software Engineering student at
+                    Pyay Technological University, focused on
+                    building real-world applications using
+                    software engineering, AI and modern web
+                    technologies.
+
+                </p>
+
+                <p class="section-text">
+
+                    My goal is to become a strong software
+                    engineer who can combine solid fundamentals
+                    with modern AI tools to create useful
+                    products and scalable systems.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SKILLS ================= -->
+
+    <section id="skills"
+             class="py-24 bg-slate-900/40">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="text-center reveal">
+
+                <p class="section-label">
+                    TECH STACK
+                </p>
+
+                <h2 class="section-title">
+                    Technologies I work with
+                </h2>
+
+            </div>
+
+
+            <div class="grid grid-cols-2 md:grid-cols-4
+                        gap-5 mt-12">
+
+                <div class="skill-card reveal">
+                    <span>🐍</span>
+                    <h3>Python</h3>
+                </div>
+
+                <div class="skill-card reveal">
+                    <span>⚡</span>
+                    <h3>Flask</h3>
+                </div>
+
+                <div class="skill-card reveal">
+                    <span>🌐</span>
+                    <h3>JavaScript</h3>
+                </div>
+
+                <div class="skill-card reveal">
+                    <span>🎨</span>
+                    <h3>Tailwind CSS</h3>
+                </div>
+
+                <div class="skill-card reveal">
+                    <span>🗄️</span>
+                    <h3>PostgreSQL</h3>
+                </div>
+
+                <div class="skill-card reveal">
+                    <span>🤖</span>
+                    <h3>AI APIs</h3>
+                </div>
+
+                <div class="skill-card reveal">
+                    <span>🔧</span>
+                    <h3>Git & GitHub</h3>
+                </div>
+
+                <div class="skill-card reveal">
+                    <span>📡</span>
+                    <h3>ESP32 / IoT</h3>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PROJECTS ================= -->
+
+   <!-- ================= PROJECTS ================= -->
+
+<section id="projects"
+         class="py-24">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <div class="reveal">
+
+            <p class="section-label">
+                FEATURED PROJECTS
+            </p>
+
+            <h2 class="section-title">
+                Things I've built
+            </h2>
+
+        </div>
+
+
+        <div class="grid md:grid-cols-2
+                    gap-6 mt-12">
+
+            <!-- 01. ASEAN WEBSITE -->
+
+            <!-- 01. ASEAN WEBSITE -->
+
+<div class="project-card reveal">
+
+    <div class="project-image">
+        🌏
+    </div>
+
+    <div class="p-6">
+
+        <p class="project-number">
+            01
+        </p>
+
+        <h3 class="project-title">
+            ASEAN Website
+        </h3>
+
+        <p class="project-description">
+
+            Multi-page informational web project
+            presenting ASEAN member states,
+            culture, and media content with
+            responsive layout and interactive
+            navigation.
+
+        </p>
+
+        <div class="flex flex-wrap gap-2 my-5">
+
+            <span class="tech-tag">HTML5</span>
+            <span class="tech-tag">CSS3</span>
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">Media &amp; UI</span>
+
+        </div>
+
+        <div class="flex gap-4">
+
+            <a href="https://lustrous-truffle-ed2812.netlify.app"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-link">
+
+                Live Demo
+                <i data-lucide="external-link"></i>
+
+            </a>
+
+            <a href="https://app.netlify.com/projects/lustrous-truffle-ed2812/overview"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-link">
+
+                Code Link
+                <i data-lucide="github"></i>
+
+            </a>
+
+            <button
+                onclick="openProject(
+                'ASEAN Website',
+                'Multi-page informational web project presenting ASEAN member states, culture, and media content with responsive layout and interactive navigation.',
+                ['HTML5', 'CSS3', 'JavaScript', 'Media & UI']
+                )"
+                class="project-link">
+
+                Details
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+            <!-- 02. PYU WEBSITE -->
+
+            <div class="project-card reveal">
+
+                <div class="project-image">
+                    🏛️
+                </div>
+
+                <div class="p-6">
+
+                    <p class="project-number">
+                        02
+                    </p>
+
+                    <h3 class="project-title">
+                        PYU Website
+                    </h3>
+
+                    <p class="project-description">
+
+                        Informational web portal for Pyay
+                        Technological University highlighting
+                        departments, academic info, and
+                        structured page sections.
+
+                    </p>
+
+                    <div class="flex flex-wrap gap-2 my-5">
+
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">Web Portal</span>
+
+                    </div>
+
+                    <div class="flex gap-4">
+
+                        <a href="https://waiyanphyo18804-rgb.github.io/PYU/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-link">
+
+                            Live Demo
+                            <i data-lucide="external-link"></i>
+
+                        </a>
+
+                        <a href="https://github.com/waiyanphyo18804-rgb/PYU"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-link">
+
+                            GitHub
+                            <i data-lucide="github"></i>
+
+                        </a>
+
+                        <button
+                            onclick="openProject(
+                            'PYU Website',
+                            'Informational web portal for Pyay Technological University highlighting departments, academic info, and structured page sections.',
+                            ['HTML5', 'CSS3', 'JavaScript', 'Web Portal']
+                            )"
+                            class="project-link">
+
+                            Details
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- 03. QUIZ WEBSITE -->
+
+            <div class="project-card reveal">
+
+                <div class="project-image">
+                    🧠
+                </div>
+
+                <div class="p-6">
+
+                    <p class="project-number">
+                        03
+                    </p>
+
+                    <h3 class="project-title">
+                        Quiz Website
+                    </h3>
+
+                    <p class="project-description">
+
+                        Interactive web quiz application with
+                        dynamic question flow, answer
+                        checking, and score calculation
+                        using client-side logic.
+
+                    </p>
+
+                    <div class="flex flex-wrap gap-2 my-5">
+
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">DOM Logic</span>
+
+                    </div>
+
+                    <div class="flex gap-4">
+
+                        <a href="https://waiyanphyo18804-rgb.github.io/puzzle-world-quiz/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-link">
+
+                            Live Demo
+                            <i data-lucide="external-link"></i>
+
+                        </a>
+
+                        <a href="https://github.com/waiyanphyo18804-rgb/puzzle-world-quiz"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-link">
+
+                            GitHub
+                            <i data-lucide="github"></i>
+
+                        </a>
+
+                        <button
+                            onclick="openProject(
+                            'Quiz Website',
+                            'Interactive web quiz application with dynamic question flow, answer checking, and score calculation using client-side logic.',
+                            ['HTML5', 'CSS3', 'JavaScript', 'DOM Logic']
+                            )"
+                            class="project-link">
+
+                            Details
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- 04. SMART HOME WEBSITE -->
+
+            <div class="project-card reveal">
+
+                <div class="project-image">
+                    🏠
+                </div>
+
+                <div class="p-6">
+
+                    <p class="project-number">
+                        04
+                    </p>
+
+                    <h3 class="project-title">
+                        Smart Home Website
+                    </h3>
+
+                    <p class="project-description">
+
+                        Connected smart home web interface
+                        for room control, device state
+                        monitoring, and 3D/web visualization
+                        linked with ESP32 / IoT hardware.
+
+                    </p>
+
+                    <div class="flex flex-wrap gap-2 my-5">
+
+                        <span class="tech-tag">ESP32 / IoT</span>
+                        <span class="tech-tag">Web UI</span>
+                        <span class="tech-tag">3D / JS</span>
+                        <span class="tech-tag">Backend API</span>
+
+                    </div>
+
+                    <div class="flex gap-4">
+
+                        <a href="https://iotsmarthomeV1.pythonanywhere.com"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-link">
+
+                            Live Demo
+                            <i data-lucide="external-link"></i>
+
+                        </a>
+
+                        <button
+                            onclick="openProject(
+                            'Smart Home Website',
+                            'Connected smart home web interface for room control, device state monitoring, and 3D/web visualization linked with ESP32 / IoT hardware.',
+                            ['ESP32 / IoT', 'Web UI', '3D / JS', 'Backend API']
+                            )"
+                            class="project-link">
+
+                            Details
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- 05. ONLINE SHOP BORROW WEBSITE -->
+
+            <div class="project-card reveal">
+
+                <div class="project-image">
+                    🛒
+                </div>
+
+                <div class="p-6">
+
+                    <p class="project-number">
+                        05
+                    </p>
+
+                    <h3 class="project-title">
+                        Online Shop Borrow Website
+                    </h3>
+
+                    <p class="project-description">
+
+                        E-commerce and item borrowing web
+                        system supporting product browsing,
+                        order/borrow requests, status
+                        tracking, and database records.
+
+                    </p>
+
+                    <div class="flex flex-wrap gap-2 my-5">
+
+                        <span class="tech-tag">Web App</span>
+                        <span class="tech-tag">Database</span>
+                        <span class="tech-tag">Order / Borrow</span>
+                        <span class="tech-tag">UI &amp; Forms</span>
+
+                    </div>
+
+                    <div class="flex gap-4">
+
+                        <a href="https://waiyanadminV1.pythonanywhere.com"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-link">
+
+                            Live Demo
+                            <i data-lucide="external-link"></i>
+
+                        </a>
+
+                        <button
+                            onclick="openProject(
+                            'Online Shop Borrow Website',
+                            'E-commerce and item borrowing web system supporting product browsing, order/borrow requests, status tracking, and database records.',
+                            ['Web App', 'Database', 'Order / Borrow', 'UI & Forms']
+                            )"
+                            class="project-link">
+
+                            Details
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- 06. BIMSTEC WEBSITE -->
+
+            <div class="project-card reveal">
+
+                <div class="project-image">
+                    🌐
+                </div>
+
+                <div class="p-6">
+
+                    <p class="project-number">
+                        06
+                    </p>
+
+                    <h3 class="project-title">
+                        BIMSTEC Website
+                    </h3>
+
+                    <p class="project-description">
+
+                        Informational web project covering
+                        BIMSTEC member countries, regional
+                        cooperation areas, and structured
+                        content presentation.
+
+                    </p>
+
+                    <div class="flex flex-wrap gap-2 my-5">
+
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">Informational UI</span>
+
+                    </div>
+
+                    <div class="flex gap-4">
+
+                        <a href="https://waiyanphyo18804-rgb.github.io/BIMSTEC/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-link">
+
+                            Live Demo
+                            <i data-lucide="external-link"></i>
+
+                        </a>
+
+                        <a href="https://github.com/waiyanphyo18804-rgb/BIMSTEC"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-link">
+
+                            GitHub
+                            <i data-lucide="github"></i>
+
+                        </a>
+
+                        <button
+                            onclick="openProject(
+                            'BIMSTEC Website',
+                            'Informational web project covering BIMSTEC member countries, regional cooperation areas, and structured content presentation.',
+                            ['HTML5', 'CSS3', 'JavaScript', 'Informational UI']
+                            )"
+                            class="project-link">
+
+                            Details
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- ================= CONTACT ================= -->
+    
+    <!-- ================= CONTACT ================= -->
+<section id="contact" class="py-24 bg-slate-900/40">
+    <div class="max-w-3xl mx-auto px-6">
+        
+        <div class="text-center reveal">
+            <p class="section-label">CONTACT</p>
+            <h2 class="section-title">Let's build something.</h2>
+            
+            <!-- အလုပ်ခန့်မယ့်သူများအတွက် စာသား -->
+            <p class="section-text mx-auto mb-8">
+                Open to junior developer roles, internships, freelance projects, and AI/IoT collaborations.
+                Feel free to reach out—I usually reply within 24 hours.
+            </p>
+
+            <!-- Telegram Direct Contact Button -->
+            <div class="flex justify-center mb-10">
+                <a href="https://t.me/waiyan_ml"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="inline-flex items-center gap-3 px-6 py-3.5 rounded-2xl bg-blue-600/10 border border-blue-500/20 text-blue-400 hover:bg-blue-600 hover:text-white transition duration-300">
+                    <i data-lucide="send"></i>
+                    Message on Telegram (@waiyan_ml)
+                </a>
+            </div>
+        </div>
+
+        <!-- Contact Form (Web3Forms ချိတ်ဆက်ပြီးသား) -->
+        <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="space-y-5 reveal">
+            
+            <!-- ဒီနေရာမှာ Web3Forms ကရတဲ့ Access Key ထည့်ပါ -->
+            <input type="hidden" name="access_key" value="b3019e81-08c5-46a1-a6e9-7d345d15c877">
+            
+            <!-- Email ဝင်လာရင် မြင်ရမယ့် ခေါင်းစဉ် -->
+            <input type="hidden" name="subject" value="New Message from Your Portfolio!">
+
+            <div>
+                <input type="text" name="name" placeholder="Your Name" required
+                       class="w-full px-5 py-4 rounded-xl bg-slate-800/50 border border-slate-700/50 text-white placeholder-slate-400 focus:outline-none focus:border-blue-500 transition">
+            </div>
+
+            <div>
+                <input type="email" name="email" placeholder="Your Email" required
+                       class="w-full px-5 py-4 rounded-xl bg-slate-800/50 border border-slate-700/50 text-white placeholder-slate-400 focus:outline-none focus:border-blue-500 transition">
+            </div>
+
+            <div>
+                <textarea name="message" rows="5" placeholder="Your Message" required
+                          class="w-full px-5 py-4 rounded-xl bg-slate-800/50 border border-slate-700/50 text-white placeholder-slate-400 focus:outline-none focus:border-blue-500 transition"></textarea>
+            </div>
+
+            <button type="submit" id="submitBtn"
+                    class="w-full py-4 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold transition shadow-lg shadow-blue-600/20">
+                Send Message
+            </button>
+
+            <!-- စာပို့ပြီးကြောင်း ပြမယ့် နေရာ -->
+            <p id="formStatus" class="text-center text-sm mt-4 hidden"></p>
+        </form>
+
+    </div>
+</section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="py-8 border-t border-slate-800">
+
+        <div class="max-w-7xl mx-auto px-6
+                    text-center text-slate-500">
+
+            © 2026 Wai Yan Phyo.
+            Built with code & AI.
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= PROJECT MODAL ================= -->
+
+    <div id="projectModal"
+         class="modal-hidden fixed inset-0 z-[100]
+                flex items-center justify-center
+                bg-black/70 backdrop-blur-sm px-6">
+
+        <div class="modal-box relative">
+
+            <button
+                onclick="closeProject()"
+                class="absolute top-4 right-4
+                       text-slate-400
+                       hover:text-white">
+
+                <i data-lucide="x"></i>
+
+            </button>
+
+            <h2 id="modalTitle"
+                class="text-2xl font-bold mb-4">
+            </h2>
+
+            <p id="modalDescription"
+               class="text-slate-400 leading-relaxed">
+            </p>
+
+            <div id="modalTags" class="flex flex-wrap gap-2 mt-5"></div>
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript -->
+
+    <script src="js/app.js"></script>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+</html>
